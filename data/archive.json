@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-11-29T15:49:21.929916Z",
+  "updatedAt": "2026-11-30T19:40:04.578367Z",
   "days": [
+    {
+      "date": "2026-11-30",
+      "marketState": "Macro Firming",
+      "intensity": 48,
+      "oneThing": "United States yield fell 6.0 bp",
+      "signals": 5,
+      "dislocations": 0,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-11-29",
       "marketState": "Macro Firming",

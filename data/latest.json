@@ -1,33 +1,33 @@
 {
   "meta": {
     "product": "BondStats Daily Signal Brief",
-    "date": "2026-11-29",
-    "generatedAt": "2026-11-29T15:49:21.929916Z",
+    "date": "2026-11-30",
+    "generatedAt": "2026-11-30T19:40:04.578367Z",
     "version": "2.0.0",
     "engine": "BondStats Signal Engine v2",
     "copyrightMethod": "Original deterministic analysis from factual official-source observations and BondStats data feeds; no third-party news articles, headlines, screenshots or editorial text are ingested, summarized or rewritten.",
     "sourceHealth": {
       "macro": {
         "status": "live",
-        "checkedAt": "2026-11-29T15:49:21.929916Z",
+        "checkedAt": "2026-11-30T19:40:04.578367Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json",
         "fallback": false
       },
       "policy": {
         "status": "live",
-        "checkedAt": "2026-11-29T15:49:21.929916Z",
+        "checkedAt": "2026-11-30T19:40:04.578367Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json",
         "fallback": false
       },
       "calendar": {
         "status": "live",
-        "checkedAt": "2026-11-29T15:49:21.929916Z",
+        "checkedAt": "2026-11-30T19:40:04.578367Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-market-calendar/data/events.json",
         "fallback": false
       },
       "yields": {
         "status": "live",
-        "checkedAt": "2026-11-29T15:49:21.929916Z",
+        "checkedAt": "2026-11-30T19:40:04.578367Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-global-yields/global_yields.json",
         "fallback": false
       }
@@ -46,13 +46,13 @@
     "reason": "The latest macro direction leans firmer, without a dominant broad rates move.",
     "previousLabel": "Macro Firming",
     "freshDailyMarkets": 10,
-    "rising": 1,
+    "rising": 0,
     "falling": 1
   },
   "oneThing": {
     "kicker": "THE ONE THING",
     "headline": "United States yield fell 6.0 bp",
-    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 71th percentile of 91 prior archived observations.",
+    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 72th percentile of 92 prior archived observations.",
     "score": 62,
     "tag": "RATES"
   },
@@ -85,20 +85,20 @@
   ],
   "signalMemory": {
     "previousState": "Macro Firming",
-    "lastSeenDate": "2026-11-28",
+    "lastSeenDate": "2026-11-29",
     "daysSinceLastSeen": 1,
-    "consecutiveDays": 2,
-    "archiveObservations": 92
+    "consecutiveDays": 3,
+    "archiveObservations": 93
   },
   "diagnostics": {
     "rates": {
       "label": "Mixed",
-      "score": -1,
+      "score": -8,
       "fresh": 10,
-      "rising": 1,
+      "rising": 0,
       "falling": 1,
-      "averageBp": -0.1,
-      "breadth": 0.0
+      "averageBp": -0.6,
+      "breadth": -0.1
     },
     "macro": {
       "label": "Firming",
@@ -128,7 +128,7 @@
     "eventRisk": {
       "label": "Normal",
       "score": 35,
-      "nextCriticalHours": null,
+      "nextCriticalHours": 151.3,
       "critical72h": 0
     }
   },
@@ -139,20 +139,9 @@
       "headline": "United States yield fell 6.0 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 62,
-      "novelty": 71,
-      "memory": "Move ranks around the 71th percentile of 91 prior archived observations.",
+      "novelty": 72,
+      "memory": "Move ranks around the 72th percentile of 92 prior archived observations.",
       "sourceName": "fred",
-      "sourceUrl": null
-    },
-    {
-      "id": "rates:euro_area",
-      "kicker": "RATES",
-      "headline": "Euro Area yield rose 4.6 bp",
-      "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 56,
-      "novelty": 77,
-      "memory": "Move ranks around the 77th percentile of 91 prior archived observations.",
-      "sourceName": "ecb",
       "sourceUrl": null
     },
     {
@@ -161,8 +150,8 @@
       "headline": "Sweden yield fell 0.0 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
-      "novelty": 31,
-      "memory": "Move ranks around the 31th percentile of 91 prior archived observations.",
+      "novelty": 32,
+      "memory": "Move ranks around the 32th percentile of 92 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
@@ -173,7 +162,7 @@
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
       "novelty": 29,
-      "memory": "Move ranks around the 29th percentile of 91 prior archived observations.",
+      "memory": "Move ranks around the 29th percentile of 92 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
@@ -184,8 +173,19 @@
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
       "novelty": 29,
-      "memory": "Move ranks around the 29th percentile of 91 prior archived observations.",
+      "memory": "Move ranks around the 29th percentile of 92 prior archived observations.",
       "sourceName": "riksbank",
+      "sourceUrl": null
+    },
+    {
+      "id": "rates:euro_area",
+      "kicker": "RATES",
+      "headline": "Euro Area yield fell 0.0 bp",
+      "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
+      "strength": 38,
+      "novelty": 0,
+      "memory": "Move ranks around the 0th percentile of 92 prior archived observations.",
+      "sourceName": "ecb",
       "sourceUrl": null
     }
   ],
@@ -200,7 +200,7 @@
       "date": "2026-11-25",
       "previousDate": "2026-11-24",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "fred",
       "tier": "delayed"
@@ -208,11 +208,11 @@
     {
       "id": "euro_area",
       "label": "Euro Area",
-      "yield": 3.3053,
-      "previousYield": 3.2592,
-      "changeBp": 4.6,
-      "date": "2026-11-26",
-      "previousDate": "2026-11-25",
+      "yield": 3.3051,
+      "previousYield": 3.3053,
+      "changeBp": -0.0,
+      "date": "2026-11-27",
+      "previousDate": "2026-11-26",
       "frequency": "Daily",
       "stalenessDays": 3.0,
       "freshDaily": true,
@@ -228,7 +228,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -242,7 +242,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -256,7 +256,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -270,7 +270,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -284,7 +284,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -298,7 +298,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -312,7 +312,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -326,7 +326,7 @@
       "date": "2026-11-27",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -633,6 +633,23 @@
       ],
       "sourceName": "U.S. Bureau of Economic Analysis",
       "sourceUrl": "https://www.bea.gov/news/schedule",
+      "official": true
+    },
+    {
+      "id": "boj-7122ee3724d4",
+      "title": "Bank of Japan Monetary Policy Decision",
+      "dateTime": "2026-12-07T03:00:00Z",
+      "timePrecision": "date",
+      "impactScore": 94.0,
+      "impact": "CRITICAL",
+      "category": "Central Bank",
+      "primaryExposure": [
+        "Sovereign bonds",
+        "FX",
+        "Rate expectations"
+      ],
+      "sourceName": "Bank of Japan",
+      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
       "official": true
     }
   ],
