@@ -1,33 +1,33 @@
 {
   "meta": {
     "product": "BondStats Daily Signal Brief",
-    "date": "2026-11-30",
-    "generatedAt": "2026-11-30T19:40:04.578367Z",
+    "date": "2026-12-02",
+    "generatedAt": "2026-12-02T03:25:24.352470Z",
     "version": "2.0.0",
     "engine": "BondStats Signal Engine v2",
     "copyrightMethod": "Original deterministic analysis from factual official-source observations and BondStats data feeds; no third-party news articles, headlines, screenshots or editorial text are ingested, summarized or rewritten.",
     "sourceHealth": {
       "macro": {
         "status": "live",
-        "checkedAt": "2026-11-30T19:40:04.578367Z",
+        "checkedAt": "2026-12-02T03:25:24.352470Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json",
         "fallback": false
       },
       "policy": {
         "status": "live",
-        "checkedAt": "2026-11-30T19:40:04.578367Z",
+        "checkedAt": "2026-12-02T03:25:24.352470Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json",
         "fallback": false
       },
       "calendar": {
         "status": "live",
-        "checkedAt": "2026-11-30T19:40:04.578367Z",
+        "checkedAt": "2026-12-02T03:25:24.352470Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-market-calendar/data/events.json",
         "fallback": false
       },
       "yields": {
         "status": "live",
-        "checkedAt": "2026-11-30T19:40:04.578367Z",
+        "checkedAt": "2026-12-02T03:25:24.352470Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-global-yields/global_yields.json",
         "fallback": false
       }
@@ -41,25 +41,25 @@
     }
   },
   "marketState": {
-    "label": "Macro Firming",
-    "intensity": 48,
-    "reason": "The latest macro direction leans firmer, without a dominant broad rates move.",
+    "label": "Cross-Signal Tension",
+    "intensity": 68,
+    "reason": "Rates and macro signals are not lining up cleanly.",
     "previousLabel": "Macro Firming",
     "freshDailyMarkets": 10,
-    "rising": 0,
-    "falling": 1
+    "rising": 2,
+    "falling": 7
   },
   "oneThing": {
     "kicker": "THE ONE THING",
-    "headline": "United States yield fell 6.0 bp",
-    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 72th percentile of 92 prior archived observations.",
-    "score": 62,
-    "tag": "RATES"
+    "headline": "Broad rate direction diverges from firmer latest macro data",
+    "body": "The qualified daily rate tape leans lower while the latest macro observations lean firmer. This is an observed cross-signal mismatch only.",
+    "score": 72,
+    "tag": "CROSS-SIGNAL"
   },
   "signalStack": [
     {
       "name": "Rates",
-      "value": "Mixed",
+      "value": "Lower",
       "status": "active"
     },
     {
@@ -79,26 +79,26 @@
     },
     {
       "name": "Divergence",
-      "value": "None qualified",
-      "status": "active"
+      "value": "Active",
+      "status": "watch"
     }
   ],
   "signalMemory": {
     "previousState": "Macro Firming",
-    "lastSeenDate": "2026-11-29",
-    "daysSinceLastSeen": 1,
-    "consecutiveDays": 3,
-    "archiveObservations": 93
+    "lastSeenDate": "2026-11-26",
+    "daysSinceLastSeen": 6,
+    "consecutiveDays": 1,
+    "archiveObservations": 94
   },
   "diagnostics": {
     "rates": {
-      "label": "Mixed",
-      "score": -8,
+      "label": "Lower",
+      "score": -32,
       "fresh": 10,
-      "rising": 0,
-      "falling": 1,
-      "averageBp": -0.6,
-      "breadth": -0.1
+      "rising": 2,
+      "falling": 7,
+      "averageBp": -2.1,
+      "breadth": -0.5
     },
     "macro": {
       "label": "Firming",
@@ -128,79 +128,98 @@
     "eventRisk": {
       "label": "Normal",
       "score": 35,
-      "nextCriticalHours": 151.3,
+      "nextCriticalHours": 119.6,
       "critical72h": 0
     }
   },
   "signals": [
     {
-      "id": "rates:united_states",
+      "id": "policy:BOC",
+      "kicker": "POLICY",
+      "headline": "Bank of Canada policy setting updated",
+      "body": "Latest decision: Hold · 3.00% · decision date 2026-12-01.",
+      "strength": 78,
+      "novelty": 100,
+      "memory": "New central-bank decision versus the previous archived Daily Signal Brief.",
+      "sourceName": "Bank of Canada",
+      "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+    },
+    {
+      "id": "rates:france",
       "kicker": "RATES",
-      "headline": "United States yield fell 6.0 bp",
+      "headline": "France yield fell 9.3 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 62,
-      "novelty": 72,
-      "memory": "Move ranks around the 72th percentile of 92 prior archived observations.",
-      "sourceName": "fred",
+      "strength": 75,
+      "novelty": 89,
+      "memory": "Move ranks around the 89th percentile of 93 prior archived observations.",
+      "sourceName": "riksbank",
+      "sourceUrl": null
+    },
+    {
+      "id": "rates:finland",
+      "kicker": "RATES",
+      "headline": "Finland yield fell 3.1 bp",
+      "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
+      "strength": 50,
+      "novelty": 77,
+      "memory": "Move ranks around the 77th percentile of 93 prior archived observations.",
+      "sourceName": "riksbank",
       "sourceUrl": null
     },
     {
       "id": "rates:sweden",
       "kicker": "RATES",
-      "headline": "Sweden yield fell 0.0 bp",
+      "headline": "Sweden yield fell 2.8 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 38,
-      "novelty": 32,
-      "memory": "Move ranks around the 32th percentile of 92 prior archived observations.",
+      "strength": 49,
+      "novelty": 67,
+      "memory": "Move ranks around the 67th percentile of 93 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
     {
-      "id": "rates:united_kingdom",
+      "id": "rates:netherlands",
       "kicker": "RATES",
-      "headline": "United Kingdom yield fell 0.0 bp",
+      "headline": "Netherlands yield fell 2.3 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 38,
-      "novelty": 29,
-      "memory": "Move ranks around the 29th percentile of 92 prior archived observations.",
+      "strength": 47,
+      "novelty": 67,
+      "memory": "Move ranks around the 67th percentile of 93 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
     {
-      "id": "rates:germany",
+      "id": "rates:denmark",
       "kicker": "RATES",
-      "headline": "Germany yield fell 0.0 bp",
+      "headline": "Denmark yield fell 2.3 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 38,
-      "novelty": 29,
-      "memory": "Move ranks around the 29th percentile of 92 prior archived observations.",
+      "strength": 47,
+      "novelty": 62,
+      "memory": "Move ranks around the 62th percentile of 93 prior archived observations.",
       "sourceName": "riksbank",
-      "sourceUrl": null
-    },
-    {
-      "id": "rates:euro_area",
-      "kicker": "RATES",
-      "headline": "Euro Area yield fell 0.0 bp",
-      "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 38,
-      "novelty": 0,
-      "memory": "Move ranks around the 0th percentile of 92 prior archived observations.",
-      "sourceName": "ecb",
       "sourceUrl": null
     }
   ],
-  "dislocations": [],
+  "dislocations": [
+    {
+      "id": "broad-rates-lower-macro-firming",
+      "pair": "RATES ↓ / MACRO FIRMING",
+      "title": "Broad rate direction diverges from firmer latest macro data",
+      "body": "The qualified daily rate tape leans lower while the latest macro observations lean firmer. This is an observed cross-signal mismatch only.",
+      "severity": 72
+    }
+  ],
   "markets": [
     {
       "id": "united_states",
       "label": "United States",
-      "yield": 4.85,
-      "previousYield": 4.91,
-      "changeBp": -6.0,
-      "date": "2026-11-25",
-      "previousDate": "2026-11-24",
+      "yield": 4.93,
+      "previousYield": 4.94,
+      "changeBp": -1.0,
+      "date": "2026-11-30",
+      "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 5.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "fred",
       "tier": "delayed"
@@ -208,13 +227,13 @@
     {
       "id": "euro_area",
       "label": "Euro Area",
-      "yield": 3.3051,
-      "previousYield": 3.3053,
-      "changeBp": -0.0,
-      "date": "2026-11-27",
-      "previousDate": "2026-11-26",
+      "yield": 3.309,
+      "previousYield": 3.3051,
+      "changeBp": 0.4,
+      "date": "2026-11-30",
+      "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "ecb",
       "tier": "delayed"
@@ -222,13 +241,13 @@
     {
       "id": "united_kingdom",
       "label": "United Kingdom",
-      "yield": 5.1784,
+      "yield": 5.1787,
       "previousYield": 5.1784,
       "changeBp": 0.0,
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -236,13 +255,13 @@
     {
       "id": "sweden",
       "label": "Sweden",
-      "yield": 3.002,
+      "yield": 2.974,
       "previousYield": 3.002,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": -2.8,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -250,13 +269,13 @@
     {
       "id": "germany",
       "label": "Germany",
-      "yield": 3.2718,
+      "yield": 3.2546,
       "previousYield": 3.2718,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": -1.7,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -264,13 +283,13 @@
     {
       "id": "france",
       "label": "France",
-      "yield": 4.7068,
+      "yield": 4.6142,
       "previousYield": 4.7068,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": -9.3,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -278,13 +297,13 @@
     {
       "id": "netherlands",
       "label": "Netherlands",
-      "yield": 3.3977,
+      "yield": 3.3744,
       "previousYield": 3.3977,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": -2.3,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -292,13 +311,13 @@
     {
       "id": "finland",
       "label": "Finland",
-      "yield": 3.6751,
+      "yield": 3.6439,
       "previousYield": 3.6751,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": -3.1,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -306,13 +325,13 @@
     {
       "id": "denmark",
       "label": "Denmark",
-      "yield": 3.0836,
+      "yield": 3.061,
       "previousYield": 3.0836,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": -2.3,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -320,13 +339,13 @@
     {
       "id": "norway",
       "label": "Norway",
-      "yield": 4.1345,
+      "yield": 4.1491,
       "previousYield": 4.1345,
-      "changeBp": 0.0,
-      "date": "2026-11-27",
+      "changeBp": 1.5,
+      "date": "2026-11-30",
       "previousDate": "2026-11-27",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 2.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -598,7 +617,7 @@
       "name": "Bank of Canada",
       "displayRate": "3.00%",
       "decision": "Hold",
-      "decisionDate": "2026-11-25",
+      "decisionDate": "2026-12-01",
       "changeBp": 0.0,
       "stance": "Neutral",
       "nextMeeting": "2026-12-09",
@@ -688,7 +707,7 @@
       "date": "2026-12-09",
       "displayRate": "3.00%",
       "decision": "Hold",
-      "decisionDate": "2026-11-25",
+      "decisionDate": "2026-12-01",
       "changeBp": 0.0,
       "stance": "Neutral",
       "direction": "Hold",
