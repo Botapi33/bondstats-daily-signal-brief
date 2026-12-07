@@ -1,33 +1,33 @@
 {
   "meta": {
     "product": "BondStats Daily Signal Brief",
-    "date": "2026-12-06",
-    "generatedAt": "2026-12-06T15:55:19.701427Z",
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-07T20:07:28.796103Z",
     "version": "2.0.0",
     "engine": "BondStats Signal Engine v2",
     "copyrightMethod": "Original deterministic analysis from factual official-source observations and BondStats data feeds; no third-party news articles, headlines, screenshots or editorial text are ingested, summarized or rewritten.",
     "sourceHealth": {
       "macro": {
         "status": "live",
-        "checkedAt": "2026-12-06T15:55:19.701427Z",
+        "checkedAt": "2026-12-07T20:07:28.796103Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json",
         "fallback": false
       },
       "policy": {
         "status": "live",
-        "checkedAt": "2026-12-06T15:55:19.701427Z",
+        "checkedAt": "2026-12-07T20:07:28.796103Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json",
         "fallback": false
       },
       "calendar": {
         "status": "live",
-        "checkedAt": "2026-12-06T15:55:19.701427Z",
+        "checkedAt": "2026-12-07T20:07:28.796103Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-market-calendar/data/events.json",
         "fallback": false
       },
       "yields": {
         "status": "live",
-        "checkedAt": "2026-12-06T15:55:19.701427Z",
+        "checkedAt": "2026-12-07T20:07:28.796103Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-global-yields/global_yields.json",
         "fallback": false
       }
@@ -41,19 +41,19 @@
     }
   },
   "marketState": {
-    "label": "Policy Event Window",
-    "intensity": 66,
-    "reason": "A critical scheduled event is inside the next 24 hours.",
-    "previousLabel": "Cross-Signal Tension",
+    "label": "Macro Firming",
+    "intensity": 48,
+    "reason": "The latest macro direction leans firmer, without a dominant broad rates move.",
+    "previousLabel": "Policy Event Window",
     "freshDailyMarkets": 10,
     "rising": 1,
     "falling": 1
   },
   "oneThing": {
     "kicker": "THE ONE THING",
-    "headline": "Euro Area yield fell 3.9 bp",
-    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 62th percentile of 97 prior archived observations.",
-    "score": 54,
+    "headline": "Euro Area yield fell 4.4 bp",
+    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 69th percentile of 98 prior archived observations.",
+    "score": 56,
     "tag": "RATES"
   },
   "signalStack": [
@@ -74,7 +74,7 @@
     },
     {
       "name": "Event risk",
-      "value": "Immediate",
+      "value": "Elevated",
       "status": "watch"
     },
     {
@@ -84,11 +84,11 @@
     }
   ],
   "signalMemory": {
-    "previousState": "Cross-Signal Tension",
-    "lastSeenDate": "2026-11-23",
-    "daysSinceLastSeen": 13,
+    "previousState": "Policy Event Window",
+    "lastSeenDate": "2026-11-30",
+    "daysSinceLastSeen": 7,
     "consecutiveDays": 1,
-    "archiveObservations": 98
+    "archiveObservations": 99
   },
   "diagnostics": {
     "rates": {
@@ -126,21 +126,21 @@
       "netRecentBp": 0.0
     },
     "eventRisk": {
-      "label": "Immediate",
-      "score": 95,
-      "nextCriticalHours": 11.1,
-      "critical72h": 1
+      "label": "Elevated",
+      "score": 80,
+      "nextCriticalHours": 46.9,
+      "critical72h": 4
     }
   },
   "signals": [
     {
       "id": "rates:euro_area",
       "kicker": "RATES",
-      "headline": "Euro Area yield fell 3.9 bp",
+      "headline": "Euro Area yield fell 4.4 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 54,
-      "novelty": 62,
-      "memory": "Move ranks around the 62th percentile of 97 prior archived observations.",
+      "strength": 56,
+      "novelty": 69,
+      "memory": "Move ranks around the 69th percentile of 98 prior archived observations.",
       "sourceName": "ecb",
       "sourceUrl": null
     },
@@ -151,7 +151,7 @@
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 42,
       "novelty": 21,
-      "memory": "Move ranks around the 21th percentile of 97 prior archived observations.",
+      "memory": "Move ranks around the 21th percentile of 98 prior archived observations.",
       "sourceName": "fred",
       "sourceUrl": null
     },
@@ -161,8 +161,8 @@
       "headline": "Sweden yield fell 0.0 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
-      "novelty": 31,
-      "memory": "Move ranks around the 31th percentile of 97 prior archived observations.",
+      "novelty": 32,
+      "memory": "Move ranks around the 32th percentile of 98 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
@@ -172,8 +172,8 @@
       "headline": "United Kingdom yield fell 0.0 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
-      "novelty": 30,
-      "memory": "Move ranks around the 30th percentile of 97 prior archived observations.",
+      "novelty": 31,
+      "memory": "Move ranks around the 31th percentile of 98 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
@@ -183,8 +183,8 @@
       "headline": "Germany yield fell 0.0 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
-      "novelty": 29,
-      "memory": "Move ranks around the 29th percentile of 97 prior archived observations.",
+      "novelty": 30,
+      "memory": "Move ranks around the 30th percentile of 98 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     }
@@ -200,7 +200,7 @@
       "date": "2026-12-03",
       "previousDate": "2026-12-02",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 4.0,
       "freshDaily": true,
       "source": "fred",
       "tier": "delayed"
@@ -208,11 +208,11 @@
     {
       "id": "euro_area",
       "label": "Euro Area",
-      "yield": 3.3089,
-      "previousYield": 3.3478,
-      "changeBp": -3.9,
-      "date": "2026-12-03",
-      "previousDate": "2026-12-02",
+      "yield": 3.265,
+      "previousYield": 3.3089,
+      "changeBp": -4.4,
+      "date": "2026-12-04",
+      "previousDate": "2026-12-03",
       "frequency": "Daily",
       "stalenessDays": 3.0,
       "freshDaily": true,
@@ -228,7 +228,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -242,7 +242,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -256,7 +256,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -270,7 +270,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -284,7 +284,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -298,7 +298,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -312,7 +312,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -326,7 +326,7 @@
       "date": "2026-12-04",
       "previousDate": "2026-12-04",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -620,23 +620,6 @@
   ],
   "nextEvents": [
     {
-      "id": "boj-7122ee3724d4",
-      "title": "Bank of Japan Monetary Policy Decision",
-      "dateTime": "2026-12-07T03:00:00Z",
-      "timePrecision": "date",
-      "impactScore": 94.0,
-      "impact": "CRITICAL",
-      "category": "Central Bank",
-      "primaryExposure": [
-        "Sovereign bonds",
-        "FX",
-        "Rate expectations"
-      ],
-      "sourceName": "Bank of Japan",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-      "official": true
-    },
-    {
       "id": "bea-6b3df82ba4a0",
       "title": "U.S. International Trade in Goods and Services",
       "dateTime": "2026-12-08T13:30:00Z",
@@ -707,6 +690,40 @@
       "id": "fed-071d957f114f",
       "title": "Federal Reserve FOMC Decision",
       "dateTime": "2026-12-10T19:00:00Z",
+      "timePrecision": "convention",
+      "impactScore": 100.0,
+      "impact": "CRITICAL",
+      "category": "Central Bank",
+      "primaryExposure": [
+        "Sovereign bonds",
+        "FX",
+        "Rate expectations"
+      ],
+      "sourceName": "Federal Reserve",
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "official": true
+    },
+    {
+      "id": "fed-5edd7dabe44e",
+      "title": "Federal Reserve FOMC Decision",
+      "dateTime": "2026-12-13T19:00:00Z",
+      "timePrecision": "convention",
+      "impactScore": 100.0,
+      "impact": "CRITICAL",
+      "category": "Central Bank",
+      "primaryExposure": [
+        "Sovereign bonds",
+        "FX",
+        "Rate expectations"
+      ],
+      "sourceName": "Federal Reserve",
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "official": true
+    },
+    {
+      "id": "fed-c309e19a151b",
+      "title": "Federal Reserve FOMC Decision",
+      "dateTime": "2026-12-14T19:00:00Z",
       "timePrecision": "convention",
       "impactScore": 100.0,
       "impact": "CRITICAL",
