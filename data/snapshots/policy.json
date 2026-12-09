@@ -1,18 +1,18 @@
 {
   "_bondstatsSnapshot": {
     "source": "policy",
-    "savedAt": "2026-12-08T18:58:37.636109Z",
+    "savedAt": "2026-12-09T21:36:08.174271Z",
     "url": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json"
   },
   "payload": {
     "meta": {
       "title": "BondStats Central Bank Watch",
-      "lastUpdated": "2026-12-08T02:03:04Z",
+      "lastUpdated": "2026-12-09T11:27:26Z",
       "methodology": "Official central-bank sources only. Last-known-good values are retained if a refresh fails.",
       "version": "2.0.0",
       "automation": "V3 autonomous official-source discovery: latest/current policy source, decision date and next meeting are rediscovered on each scheduled run. Last-known-good data is retained on source/parser failure.",
-      "lastChecked": "2026-12-08T18:31:27Z",
-      "lastSuccessfulDataUpdate": "2026-12-08T02:03:04Z",
+      "lastChecked": "2026-12-09T11:27:26Z",
+      "lastSuccessfulDataUpdate": "2026-12-09T11:27:26Z",
       "verifiedAgainstOfficialSources": "2026-08-28",
       "verificationNote": "Seed policy rates and next-meeting dates verified against official central-bank sources before release.",
       "refreshResults": {
@@ -20,7 +20,7 @@
           "state": "ok",
           "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
           "decisionDate": "2026-10-28",
-          "nextMeeting": "2026-12-09"
+          "nextMeeting": "2027-01-26"
         },
         "ECB": {
           "state": "degraded",
@@ -47,8 +47,8 @@
         "BOC": {
           "state": "ok",
           "source": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
-          "decisionDate": "2026-12-02",
-          "nextMeeting": "2026-12-09"
+          "decisionDate": "2026-12-09",
+          "nextMeeting": "2026-12-10"
         },
         "RBA": {
           "state": "ok",
@@ -75,8 +75,8 @@
         "decisionDate": "2026-10-28",
         "previousDisplayRate": "3.50–3.75%",
         "changeBp": 0,
-        "nextMeeting": "2026-12-09",
-        "nextMeetingLabel": "8–9 December 2026",
+        "nextMeeting": "2027-01-26",
+        "nextMeetingLabel": "25–26 January 2027",
         "target": "2% inflation over the longer run",
         "stance": "Restrictive",
         "direction": "Hold",
@@ -84,9 +84,9 @@
         "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
         "scheduleUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "status": "official",
-        "lastChecked": "2026-12-08T18:31:27Z",
+        "lastChecked": "2026-12-09T11:27:26Z",
         "refreshState": "ok",
-        "lastSuccessfulDataUpdate": "2026-10-28T22:37:10Z"
+        "lastSuccessfulDataUpdate": "2026-12-09T11:27:26Z"
       },
       {
         "id": "ECB",
@@ -121,7 +121,7 @@
         "scheduleUrl": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "status": "official",
         "refreshState": "degraded",
-        "lastChecked": "2026-12-08T18:31:27Z"
+        "lastChecked": "2026-12-09T11:27:26Z"
       },
       {
         "id": "BOE",
@@ -146,7 +146,7 @@
         "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
         "scheduleUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
         "status": "official",
-        "lastChecked": "2026-12-08T18:31:27Z",
+        "lastChecked": "2026-12-09T11:27:26Z",
         "refreshState": "ok",
         "lastSuccessfulDataUpdate": "2026-11-05T19:58:28Z"
       },
@@ -172,7 +172,7 @@
         "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260319a.htm",
         "scheduleUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
         "status": "official",
-        "lastChecked": "2026-12-08T18:31:27Z",
+        "lastChecked": "2026-12-09T11:27:26Z",
         "refreshState": "ok",
         "lastSuccessfulDataUpdate": "2026-10-30T05:51:58Z"
       },
@@ -198,7 +198,7 @@
         "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
         "scheduleUrl": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "status": "official",
-        "lastChecked": "2026-12-08T18:31:27Z",
+        "lastChecked": "2026-12-09T11:27:26Z",
         "refreshState": "ok",
         "lastSuccessfulDataUpdate": "2026-10-29T13:05:02Z"
       },
@@ -222,11 +222,11 @@
           ]
         ],
         "decision": "Hold",
-        "decisionDate": "2026-12-02",
+        "decisionDate": "2026-12-09",
         "previousDisplayRate": "2.25%",
         "changeBp": 0,
-        "nextMeeting": "2026-12-09",
-        "nextMeetingLabel": "9 December 2026",
+        "nextMeeting": "2026-12-10",
+        "nextMeetingLabel": "10 December 2026",
         "target": "2% inflation, midpoint of 1–3% range",
         "stance": "Neutral",
         "direction": "Hold",
@@ -234,9 +234,9 @@
         "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
         "scheduleUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
         "status": "official",
-        "lastChecked": "2026-12-08T18:31:27Z",
+        "lastChecked": "2026-12-09T11:27:26Z",
         "refreshState": "ok",
-        "lastSuccessfulDataUpdate": "2026-12-03T07:27:02Z"
+        "lastSuccessfulDataUpdate": "2026-12-09T11:27:26Z"
       },
       {
         "id": "RBA",
@@ -260,7 +260,7 @@
         "sourceUrl": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
         "scheduleUrl": "https://www.rba.gov.au/coming-up/",
         "status": "official",
-        "lastChecked": "2026-12-08T18:31:27Z",
+        "lastChecked": "2026-12-09T11:27:26Z",
         "refreshState": "ok",
         "lastSuccessfulDataUpdate": "2026-12-08T02:03:04Z"
       }
