@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-12-09T21:36:08.174271Z",
+  "updatedAt": "2026-12-10T23:26:14.592920Z",
   "days": [
+    {
+      "date": "2026-12-10",
+      "marketState": "Macro Firming",
+      "intensity": 48,
+      "oneThing": "Swiss National Bank policy setting updated",
+      "signals": 7,
+      "dislocations": 0,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-12-09",
       "marketState": "Cross-Signal Tension",
