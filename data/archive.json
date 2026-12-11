@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-12-10T23:26:14.592920Z",
+  "updatedAt": "2026-12-11T23:52:28.074428Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "marketState": "Cross-Signal Tension",
+      "intensity": 68,
+      "oneThing": "Broad rate direction diverges from firmer latest macro data",
+      "signals": 6,
+      "dislocations": 1,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-12-10",
       "marketState": "Macro Firming",
