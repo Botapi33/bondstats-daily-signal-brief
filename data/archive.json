@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-12-12T22:40:00.574823Z",
+  "updatedAt": "2026-12-13T22:09:14.203925Z",
   "days": [
+    {
+      "date": "2026-12-13",
+      "marketState": "Policy Event Window",
+      "intensity": 66,
+      "oneThing": "Euro Area yield fell 3.0 bp",
+      "signals": 5,
+      "dislocations": 0,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-12-12",
       "marketState": "Cross-Signal Tension",
