@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-12-19T12:42:10.176182Z",
+  "updatedAt": "2026-12-20T12:47:28.629395Z",
   "days": [
+    {
+      "date": "2026-12-20",
+      "marketState": "Macro Firming",
+      "intensity": 48,
+      "oneThing": "United States yield rose 9.0 bp",
+      "signals": 5,
+      "dislocations": 0,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-12-19",
       "marketState": "Macro Firming",

@@ -1,13 +1,13 @@
 {
   "_bondstatsSnapshot": {
     "source": "yields",
-    "savedAt": "2026-12-19T12:42:10.176182Z",
+    "savedAt": "2026-12-20T12:47:28.629395Z",
     "url": "https://botapi33.github.io/bondstats-global-yields/global_yields.json"
   },
   "payload": {
     "meta": {
       "title": "BondStats Global Yields",
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-20"
     },
     "countries": {
       "united_states": {
@@ -19,7 +19,7 @@
         "previousDate": "2026-12-16",
         "previousValue": 4.9,
         "change": 0.09,
-        "stalenessDays": 2,
+        "stalenessDays": 3,
         "tier": "delayed",
         "isFallback": false
       },
@@ -32,7 +32,7 @@
         "previousDate": "2026-12-16",
         "previousValue": 3.1524,
         "change": 0.0616,
-        "stalenessDays": 2,
+        "stalenessDays": 3,
         "tier": "delayed",
         "isFallback": false
       },
@@ -42,11 +42,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 5.0165,
-        "previousDate": "2026-12-17",
-        "previousValue": 5.0396,
-        "change": -0.0231,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 5.0165,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "canada": {
@@ -58,7 +58,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 3.8748,
         "change": -0.1518,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": true
       },
@@ -71,7 +71,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 5.265,
         "change": -0.272,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": true
       },
@@ -81,11 +81,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 2.943,
-        "previousDate": "2026-12-17",
-        "previousValue": 2.932,
-        "change": 0.011,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 2.943,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "germany": {
@@ -94,11 +94,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 3.1782,
-        "previousDate": "2026-12-17",
-        "previousValue": 3.1892,
-        "change": -0.011,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 3.1782,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "france": {
@@ -107,11 +107,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 4.5254,
-        "previousDate": "2026-12-17",
-        "previousValue": 4.532,
-        "change": -0.0066,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 4.5254,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "italy": {
@@ -123,7 +123,7 @@
         "previousDate": "2026-09-01",
         "previousValue": 4.3622,
         "change": 0.3175,
-        "stalenessDays": 79,
+        "stalenessDays": 80,
         "tier": "monthly",
         "isFallback": false
       },
@@ -136,7 +136,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 4.0715,
         "change": -0.1837,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -146,11 +146,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 3.3033,
-        "previousDate": "2026-12-17",
-        "previousValue": 3.3138,
-        "change": -0.0105,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 3.3033,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "switzerland": {
@@ -162,7 +162,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 0.51,
         "change": 0.07,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -175,7 +175,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 3.1683,
         "change": -0.1362,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -188,7 +188,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 4.38,
         "change": -0.04,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -201,7 +201,7 @@
         "previousDate": "2026-09-01",
         "previousValue": 3.6867,
         "change": 0.0031,
-        "stalenessDays": 79,
+        "stalenessDays": 80,
         "tier": "monthly",
         "isFallback": false
       },
@@ -214,7 +214,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 3.92,
         "change": -0.18,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -224,11 +224,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 3.5537,
-        "previousDate": "2026-12-17",
-        "previousValue": 3.5649,
-        "change": -0.0112,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 3.5537,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "ireland": {
@@ -240,7 +240,7 @@
         "previousDate": "2026-09-01",
         "previousValue": 3.5911,
         "change": -0.0386,
-        "stalenessDays": 79,
+        "stalenessDays": 80,
         "tier": "monthly",
         "isFallback": false
       },
@@ -250,11 +250,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 2.9695,
-        "previousDate": "2026-12-17",
-        "previousValue": 3.0093,
-        "change": -0.0398,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 2.9695,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "norway": {
@@ -263,11 +263,11 @@
         "frequency": "Daily",
         "date": "2026-12-18",
         "value": 4.2691,
-        "previousDate": "2026-12-17",
-        "previousValue": 4.1988,
-        "change": 0.0703,
-        "stalenessDays": 1,
-        "tier": "daily",
+        "previousDate": "2026-12-18",
+        "previousValue": 4.2691,
+        "change": 0.0,
+        "stalenessDays": 2,
+        "tier": "delayed",
         "isFallback": false
       },
       "india": {
@@ -279,7 +279,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 7.39,
         "change": -0.11,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -292,7 +292,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 4.21,
         "change": -0.308,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -305,7 +305,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 5.01,
         "change": -0.23,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -318,7 +318,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 4.41,
         "change": -0.22,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -331,7 +331,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 4.21,
         "change": 0.02,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -344,7 +344,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 9.25,
         "change": 0.03,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -357,7 +357,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 6.32,
         "change": -0.14,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -370,7 +370,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 5.3725,
         "change": -0.1301,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -383,7 +383,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 5.57,
         "change": -0.13,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -396,7 +396,7 @@
         "previousDate": "2026-09-01",
         "previousValue": 4.1637,
         "change": 0.1463,
-        "stalenessDays": 79,
+        "stalenessDays": 80,
         "tier": "monthly",
         "isFallback": false
       },
@@ -409,7 +409,7 @@
         "previousDate": "2026-09-01",
         "previousValue": 3.86,
         "change": 0.13,
-        "stalenessDays": 79,
+        "stalenessDays": 80,
         "tier": "monthly",
         "isFallback": false
       },
@@ -422,7 +422,7 @@
         "previousDate": "2026-09-01",
         "previousValue": 2.88,
         "change": 0.0,
-        "stalenessDays": 79,
+        "stalenessDays": 80,
         "tier": "monthly",
         "isFallback": false
       },
@@ -435,7 +435,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 6.05,
         "change": -0.03,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       },
@@ -448,7 +448,7 @@
         "previousDate": "2026-10-01",
         "previousValue": 8.94,
         "change": -0.18,
-        "stalenessDays": 48,
+        "stalenessDays": 49,
         "tier": "monthly",
         "isFallback": false
       }
