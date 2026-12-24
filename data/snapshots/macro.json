@@ -1,16 +1,16 @@
 {
   "_bondstatsSnapshot": {
     "source": "macro",
-    "savedAt": "2026-12-23T14:14:55.441632Z",
+    "savedAt": "2026-12-24T14:17:02.435330Z",
     "url": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json"
   },
   "payload": {
     "meta": {
       "product": "BondStats Macro Data Watch",
       "version": "1.0.0",
-      "lastChecked": "2026-12-23T14:02:38Z",
-      "lastSuccessfulDataUpdate": "2026-11-25T21:49:45Z",
-      "lastUpdated": "2026-11-25T21:49:45Z",
+      "lastChecked": "2026-12-24T06:23:45Z",
+      "lastSuccessfulDataUpdate": "2026-12-23T23:14:59Z",
+      "lastUpdated": "2026-12-23T23:14:59Z",
       "healthySources": 1,
       "degradedSources": 2,
       "methodology": "Official-source-only. No consensus forecasts. No third-party editorial data. Last-known-good values are retained on parser/source failure.",
@@ -119,12 +119,12 @@
         "name": "PCE Inflation",
         "label": "PCE price index",
         "value": 3.8,
-        "previous": 3.7,
+        "previous": 3.9,
         "unit": "%",
         "transform": "YoY",
-        "period": "Oct 2026",
+        "period": "Nov 2026",
         "frequency": "Monthly",
-        "direction": "up",
+        "direction": "down",
         "marketRelevance": "Critical",
         "sourceName": "U.S. Bureau of Economic Analysis",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
@@ -136,11 +136,11 @@
         "group": "Inflation",
         "name": "Core PCE",
         "label": "PCE price index excluding food and energy",
-        "value": 3.3,
-        "previous": 3.1,
+        "value": 3.4,
+        "previous": 3.3,
         "unit": "%",
         "transform": "YoY",
-        "period": "Oct 2026",
+        "period": "Nov 2026",
         "frequency": "Monthly",
         "direction": "up",
         "marketRelevance": "Critical",
@@ -242,16 +242,16 @@
     "sourceHealth": {
       "BLS": {
         "state": "degraded",
-        "lastChecked": "2026-12-23T14:02:38Z",
+        "lastChecked": "2026-12-24T06:23:45Z",
         "error": "could not convert string to float: '-'"
       },
       "BEA": {
         "state": "ok",
-        "lastChecked": "2026-12-23T14:02:38Z"
+        "lastChecked": "2026-12-24T06:23:45Z"
       },
       "EUROSTAT": {
         "state": "degraded",
-        "lastChecked": "2026-12-23T14:02:38Z",
+        "lastChecked": "2026-12-24T06:23:45Z",
         "error": "Eurostat query not singleton on geo"
       }
     }

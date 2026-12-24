@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-12-23T14:14:55.441632Z",
+  "updatedAt": "2026-12-24T14:17:02.435330Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "marketState": "Rates Repricing Higher",
+      "intensity": 60,
+      "oneThing": "New United States Core PCE observation",
+      "signals": 7,
+      "dislocations": 0,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-12-23",
       "marketState": "Rates Repricing Higher",
