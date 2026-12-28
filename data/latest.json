@@ -1,33 +1,33 @@
 {
   "meta": {
     "product": "BondStats Daily Signal Brief",
-    "date": "2026-12-27",
-    "generatedAt": "2026-12-27T13:53:25.155381Z",
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-28T17:10:33.328733Z",
     "version": "2.0.0",
     "engine": "BondStats Signal Engine v2",
     "copyrightMethod": "Original deterministic analysis from factual official-source observations and BondStats data feeds; no third-party news articles, headlines, screenshots or editorial text are ingested, summarized or rewritten.",
     "sourceHealth": {
       "macro": {
         "status": "live",
-        "checkedAt": "2026-12-27T13:53:25.155381Z",
+        "checkedAt": "2026-12-28T17:10:33.328733Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json",
         "fallback": false
       },
       "policy": {
         "status": "live",
-        "checkedAt": "2026-12-27T13:53:25.155381Z",
+        "checkedAt": "2026-12-28T17:10:33.328733Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json",
         "fallback": false
       },
       "calendar": {
         "status": "live",
-        "checkedAt": "2026-12-27T13:53:25.155381Z",
+        "checkedAt": "2026-12-28T17:10:33.328733Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-market-calendar/data/events.json",
         "fallback": false
       },
       "yields": {
         "status": "live",
-        "checkedAt": "2026-12-27T13:53:25.155381Z",
+        "checkedAt": "2026-12-28T17:10:33.328733Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-global-yields/global_yields.json",
         "fallback": false
       }
@@ -42,18 +42,18 @@
   },
   "marketState": {
     "label": "Mixed",
-    "intensity": 22,
+    "intensity": 31,
     "reason": "No single qualified cross-market direction dominates the current signal set.",
-    "previousLabel": "Policy Event Window",
+    "previousLabel": "Mixed",
     "freshDailyMarkets": 10,
     "rising": 1,
     "falling": 0
   },
   "oneThing": {
     "kicker": "THE ONE THING",
-    "headline": "Euro Area yield rose 1.6 bp",
-    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 26th percentile of 117 prior archived observations.",
-    "score": 44,
+    "headline": "Euro Area yield rose 0.5 bp",
+    "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause. Move ranks around the 7th percentile of 118 prior archived observations.",
+    "score": 40,
     "tag": "RATES"
   },
   "signalStack": [
@@ -74,8 +74,8 @@
     },
     {
       "name": "Event risk",
-      "value": "Normal",
-      "status": "active"
+      "value": "Elevated",
+      "status": "watch"
     },
     {
       "name": "Divergence",
@@ -84,20 +84,20 @@
     }
   ],
   "signalMemory": {
-    "previousState": "Policy Event Window",
-    "lastSeenDate": "2026-12-25",
-    "daysSinceLastSeen": 2,
-    "consecutiveDays": 1,
-    "archiveObservations": 118
+    "previousState": "Mixed",
+    "lastSeenDate": "2026-12-27",
+    "daysSinceLastSeen": 1,
+    "consecutiveDays": 2,
+    "archiveObservations": 119
   },
   "diagnostics": {
     "rates": {
       "label": "Mixed",
-      "score": 5,
+      "score": 4,
       "fresh": 10,
       "rising": 1,
       "falling": 0,
-      "averageBp": 0.2,
+      "averageBp": 0.1,
       "breadth": 0.1
     },
     "macro": {
@@ -126,22 +126,33 @@
       "netRecentBp": 0.0
     },
     "eventRisk": {
-      "label": "Normal",
-      "score": 35,
-      "nextCriticalHours": 77.1,
-      "critical72h": 0
+      "label": "Elevated",
+      "score": 80,
+      "nextCriticalHours": 49.8,
+      "critical72h": 1
     }
   },
   "signals": [
     {
       "id": "rates:euro_area",
       "kicker": "RATES",
-      "headline": "Euro Area yield rose 1.6 bp",
+      "headline": "Euro Area yield rose 0.5 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 44,
-      "novelty": 26,
-      "memory": "Move ranks around the 26th percentile of 117 prior archived observations.",
+      "strength": 40,
+      "novelty": 7,
+      "memory": "Move ranks around the 7th percentile of 118 prior archived observations.",
       "sourceName": "ecb",
+      "sourceUrl": null
+    },
+    {
+      "id": "rates:sweden",
+      "kicker": "RATES",
+      "headline": "Sweden yield fell 0.0 bp",
+      "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
+      "strength": 38,
+      "novelty": 33,
+      "memory": "Move ranks around the 33th percentile of 118 prior archived observations.",
+      "sourceName": "riksbank",
       "sourceUrl": null
     },
     {
@@ -151,18 +162,7 @@
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
       "novelty": 32,
-      "memory": "Move ranks around the 32th percentile of 117 prior archived observations.",
-      "sourceName": "riksbank",
-      "sourceUrl": null
-    },
-    {
-      "id": "rates:sweden",
-      "kicker": "RATES",
-      "headline": "Sweden yield fell 0.0 bp",
-      "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
-      "strength": 38,
-      "novelty": 32,
-      "memory": "Move ranks around the 32th percentile of 117 prior archived observations.",
+      "memory": "Move ranks around the 32th percentile of 118 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
@@ -173,7 +173,7 @@
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
       "novelty": 31,
-      "memory": "Move ranks around the 31th percentile of 117 prior archived observations.",
+      "memory": "Move ranks around the 31th percentile of 118 prior archived observations.",
       "sourceName": "riksbank",
       "sourceUrl": null
     },
@@ -183,8 +183,8 @@
       "headline": "United States yield fell 0.0 bp",
       "body": "A verified fresh daily sovereign-yield move. BondStats reports the observed change without assigning a news-driven cause.",
       "strength": 38,
-      "novelty": 7,
-      "memory": "Move ranks around the 7th percentile of 117 prior archived observations.",
+      "novelty": 8,
+      "memory": "Move ranks around the 8th percentile of 118 prior archived observations.",
       "sourceName": "fred",
       "sourceUrl": null
     }
@@ -200,7 +200,7 @@
       "date": "2026-12-22",
       "previousDate": "2026-12-21",
       "frequency": "Daily",
-      "stalenessDays": 5.0,
+      "stalenessDays": 6.0,
       "freshDaily": true,
       "source": "fred",
       "tier": "delayed"
@@ -208,11 +208,11 @@
     {
       "id": "euro_area",
       "label": "Euro Area",
-      "yield": 3.2953,
-      "previousYield": 3.2798,
-      "changeBp": 1.6,
-      "date": "2026-12-23",
-      "previousDate": "2026-12-22",
+      "yield": 3.3,
+      "previousYield": 3.2953,
+      "changeBp": 0.5,
+      "date": "2026-12-24",
+      "previousDate": "2026-12-23",
       "frequency": "Daily",
       "stalenessDays": 4.0,
       "freshDaily": true,
@@ -228,7 +228,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -242,7 +242,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -256,7 +256,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -270,7 +270,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -284,7 +284,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -298,7 +298,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -312,7 +312,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -326,7 +326,7 @@
       "date": "2026-12-23",
       "previousDate": "2026-12-23",
       "frequency": "Daily",
-      "stalenessDays": 4.0,
+      "stalenessDays": 5.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -579,7 +579,7 @@
       "stance": "Accommodative",
       "nextMeeting": "2027-01-22",
       "sourceName": "Bank of Japan",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260319a.htm"
+      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260428a.htm"
     },
     {
       "id": "SNB",
@@ -649,7 +649,7 @@
       "stance": "Accommodative",
       "direction": "Hold",
       "sourceName": "Bank of Japan",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260319a.htm",
+      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260428a.htm",
       "scheduleUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
     },
     {
