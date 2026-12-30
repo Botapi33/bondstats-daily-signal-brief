@@ -1,14 +1,14 @@
 {
   "_bondstatsSnapshot": {
     "source": "macro",
-    "savedAt": "2026-12-29T15:22:29.520964Z",
+    "savedAt": "2026-12-30T14:39:32.938351Z",
     "url": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json"
   },
   "payload": {
     "meta": {
       "product": "BondStats Macro Data Watch",
       "version": "1.0.0",
-      "lastChecked": "2026-12-29T07:24:39Z",
+      "lastChecked": "2026-12-30T06:50:20Z",
       "lastSuccessfulDataUpdate": "2026-12-23T23:14:59Z",
       "lastUpdated": "2026-12-23T23:14:59Z",
       "healthySources": 1,
@@ -242,16 +242,16 @@
     "sourceHealth": {
       "BLS": {
         "state": "degraded",
-        "lastChecked": "2026-12-29T07:24:39Z",
+        "lastChecked": "2026-12-30T06:50:20Z",
         "error": "could not convert string to float: '-'"
       },
       "BEA": {
         "state": "ok",
-        "lastChecked": "2026-12-29T07:24:39Z"
+        "lastChecked": "2026-12-30T06:50:20Z"
       },
       "EUROSTAT": {
         "state": "degraded",
-        "lastChecked": "2026-12-29T07:24:39Z",
+        "lastChecked": "2026-12-30T06:50:20Z",
         "error": "Eurostat query not singleton on geo"
       }
     }
