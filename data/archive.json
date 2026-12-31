@@ -1,8 +1,17 @@
 {
   "product": "BondStats Daily Signal Brief",
   "version": "2.0.0",
-  "updatedAt": "2026-12-30T14:39:32.938351Z",
+  "updatedAt": "2026-12-31T14:51:10.503949Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "marketState": "Mixed",
+      "intensity": 27,
+      "oneThing": "Euro Area yield rose 2.9 bp",
+      "signals": 5,
+      "dislocations": 0,
+      "sourceIntegrity": "Verified live"
+    },
     {
       "date": "2026-12-30",
       "marketState": "Rates Repricing Higher",
