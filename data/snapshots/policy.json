@@ -1,7 +1,7 @@
 {
   "_bondstatsSnapshot": {
     "source": "policy",
-    "savedAt": "2027-01-01T15:18:20.155960Z",
+    "savedAt": "2027-01-02T13:59:27.566278Z",
     "url": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json"
   },
   "payload": {
@@ -11,7 +11,7 @@
       "methodology": "Official central-bank sources only. Last-known-good values are retained if a refresh fails.",
       "version": "2.0.0",
       "automation": "V3 autonomous official-source discovery: latest/current policy source, decision date and next meeting are rediscovered on each scheduled run. Last-known-good data is retained on source/parser failure.",
-      "lastChecked": "2027-01-01T06:58:22Z",
+      "lastChecked": "2027-01-02T06:23:48Z",
       "lastSuccessfulDataUpdate": "2026-12-23T22:59:08Z",
       "verifiedAgainstOfficialSources": "2026-08-28",
       "verificationNote": "Seed policy rates and next-meeting dates verified against official central-bank sources before release.",
@@ -76,7 +76,7 @@
         "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
         "scheduleUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "status": "official",
-        "lastChecked": "2027-01-01T06:58:22Z",
+        "lastChecked": "2027-01-02T06:23:48Z",
         "refreshState": "degraded",
         "lastSuccessfulDataUpdate": "2026-12-09T11:27:26Z"
       },
@@ -113,7 +113,7 @@
         "scheduleUrl": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "status": "official",
         "refreshState": "degraded",
-        "lastChecked": "2027-01-01T06:58:22Z"
+        "lastChecked": "2027-01-02T06:23:48Z"
       },
       {
         "id": "BOE",
@@ -138,7 +138,7 @@
         "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
         "scheduleUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
         "status": "official",
-        "lastChecked": "2027-01-01T06:58:22Z",
+        "lastChecked": "2027-01-02T06:23:48Z",
         "refreshState": "ok",
         "lastSuccessfulDataUpdate": "2026-12-17T13:09:44Z"
       },
@@ -164,7 +164,7 @@
         "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260428a.htm",
         "scheduleUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
         "status": "official",
-        "lastChecked": "2027-01-01T06:58:22Z",
+        "lastChecked": "2027-01-02T06:23:48Z",
         "refreshState": "degraded",
         "lastSuccessfulDataUpdate": "2026-12-18T12:50:11Z"
       },
@@ -190,7 +190,7 @@
         "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
         "scheduleUrl": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "status": "official",
-        "lastChecked": "2027-01-01T06:58:22Z",
+        "lastChecked": "2027-01-02T06:23:48Z",
         "refreshState": "ok",
         "lastSuccessfulDataUpdate": "2026-12-10T22:49:32Z"
       },
@@ -226,7 +226,7 @@
         "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
         "scheduleUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
         "status": "official",
-        "lastChecked": "2027-01-01T06:58:22Z",
+        "lastChecked": "2027-01-02T06:23:48Z",
         "refreshState": "degraded",
         "lastSuccessfulDataUpdate": "2026-12-23T22:59:08Z"
       },
@@ -252,7 +252,7 @@
         "sourceUrl": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
         "scheduleUrl": "https://www.rba.gov.au/coming-up/",
         "status": "official",
-        "lastChecked": "2027-01-01T06:58:22Z",
+        "lastChecked": "2027-01-02T06:23:48Z",
         "refreshState": "degraded",
         "lastSuccessfulDataUpdate": "2026-12-08T02:03:04Z"
       }

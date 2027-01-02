@@ -1,33 +1,33 @@
 {
   "meta": {
     "product": "BondStats Daily Signal Brief",
-    "date": "2027-01-01",
-    "generatedAt": "2027-01-01T15:18:20.155960Z",
+    "date": "2027-01-02",
+    "generatedAt": "2027-01-02T13:59:27.566278Z",
     "version": "2.0.0",
     "engine": "BondStats Signal Engine v2",
     "copyrightMethod": "Original deterministic analysis from factual official-source observations and BondStats data feeds; no third-party news articles, headlines, screenshots or editorial text are ingested, summarized or rewritten.",
     "sourceHealth": {
       "macro": {
         "status": "live",
-        "checkedAt": "2027-01-01T15:18:20.155960Z",
+        "checkedAt": "2027-01-02T13:59:27.566278Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-macro-data-watch/data/macro.json",
         "fallback": false
       },
       "policy": {
         "status": "live",
-        "checkedAt": "2027-01-01T15:18:20.155960Z",
+        "checkedAt": "2027-01-02T13:59:27.566278Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-central-bank-watch/data/policy.json",
         "fallback": false
       },
       "calendar": {
         "status": "live",
-        "checkedAt": "2027-01-01T15:18:20.155960Z",
+        "checkedAt": "2027-01-02T13:59:27.566278Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-market-calendar/data/events.json",
         "fallback": false
       },
       "yields": {
         "status": "live",
-        "checkedAt": "2027-01-01T15:18:20.155960Z",
+        "checkedAt": "2027-01-02T13:59:27.566278Z",
         "sourceUrl": "https://botapi33.github.io/bondstats-global-yields/global_yields.json",
         "fallback": false
       }
@@ -41,10 +41,10 @@
     }
   },
   "marketState": {
-    "label": "Policy Event Window",
-    "intensity": 66,
-    "reason": "A critical scheduled event is inside the next 24 hours.",
-    "previousLabel": "Mixed",
+    "label": "Mixed",
+    "intensity": 20,
+    "reason": "No single qualified cross-market direction dominates the current signal set.",
+    "previousLabel": "Policy Event Window",
     "freshDailyMarkets": 10,
     "rising": 1,
     "falling": 1
@@ -74,8 +74,8 @@
     },
     {
       "name": "Event risk",
-      "value": "Immediate",
-      "status": "watch"
+      "value": "Normal",
+      "status": "active"
     },
     {
       "name": "Divergence",
@@ -84,9 +84,9 @@
     }
   ],
   "signalMemory": {
-    "previousState": "Mixed",
-    "lastSeenDate": "2026-12-26",
-    "daysSinceLastSeen": 6,
+    "previousState": "Policy Event Window",
+    "lastSeenDate": "2026-12-31",
+    "daysSinceLastSeen": 2,
     "consecutiveDays": 1,
     "archiveObservations": 120
   },
@@ -126,10 +126,10 @@
       "netRecentBp": 0.0
     },
     "eventRisk": {
-      "label": "Immediate",
-      "score": 95,
-      "nextCriticalHours": 11.7,
-      "critical72h": 1
+      "label": "Normal",
+      "score": 35,
+      "nextCriticalHours": null,
+      "critical72h": 0
     }
   },
   "signals": [
@@ -200,7 +200,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-29",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "fred",
       "tier": "delayed"
@@ -214,7 +214,7 @@
       "date": "2026-12-29",
       "previousDate": "2026-12-28",
       "frequency": "Daily",
-      "stalenessDays": 3.0,
+      "stalenessDays": 4.0,
       "freshDaily": true,
       "source": "ecb",
       "tier": "delayed"
@@ -228,7 +228,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -242,7 +242,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -256,7 +256,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -270,7 +270,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -284,7 +284,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -298,7 +298,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -312,7 +312,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -326,7 +326,7 @@
       "date": "2026-12-30",
       "previousDate": "2026-12-30",
       "frequency": "Daily",
-      "stalenessDays": 2.0,
+      "stalenessDays": 3.0,
       "freshDaily": true,
       "source": "riksbank",
       "tier": "delayed"
@@ -619,23 +619,6 @@
     }
   ],
   "nextEvents": [
-    {
-      "id": "boj-3d9767c54385",
-      "title": "Bank of Japan Monetary Policy Decision",
-      "dateTime": "2027-01-02T03:00:00Z",
-      "timePrecision": "date",
-      "impactScore": 94.0,
-      "impact": "CRITICAL",
-      "category": "Central Bank",
-      "primaryExposure": [
-        "Sovereign bonds",
-        "FX",
-        "Rate expectations"
-      ],
-      "sourceName": "Bank of Japan",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-      "official": true
-    },
     {
       "id": "bea-e9de85d97a44",
       "title": "U.S. International Trade in Goods and Services",

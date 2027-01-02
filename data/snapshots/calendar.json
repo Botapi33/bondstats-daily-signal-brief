@@ -1,14 +1,14 @@
 {
   "_bondstatsSnapshot": {
     "source": "calendar",
-    "savedAt": "2027-01-01T15:18:20.155960Z",
+    "savedAt": "2027-01-02T13:59:27.566278Z",
     "url": "https://botapi33.github.io/bondstats-market-calendar/data/events.json"
   },
   "payload": {
     "meta": {
       "name": "BondStats Market Calendar",
       "version": "2.0.0-final",
-      "generatedAt": "2027-01-01T06:49:48.474267Z",
+      "generatedAt": "2027-01-02T13:39:25.480116Z",
       "timezone": "UTC",
       "method": "Official-source ingestion + deterministic BondStats market-impact model",
       "coverage": [
@@ -29,30 +29,6 @@
       ]
     },
     "events": [
-      {
-        "id": "fed-cee88d562a56",
-        "title": "Federal Reserve FOMC Decision",
-        "country": "US",
-        "region": "North America",
-        "category": "Central Bank",
-        "eventType": "policy",
-        "timestamp": "2026-12-30T19:00:00Z",
-        "timePrecision": "convention",
-        "impactScore": 100,
-        "impactLabel": "CRITICAL",
-        "primaryExposure": [
-          "Sovereign bonds",
-          "FX",
-          "Rate expectations"
-        ],
-        "source": "Federal Reserve",
-        "sourceShort": "Fed",
-        "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-        "official": true,
-        "status": "scheduled",
-        "description": "Federal Open Market Committee policy decision.",
-        "timingNote": "Meeting date is official. Timestamp uses the standard scheduled FOMC decision-release convention."
-      },
       {
         "id": "boj-01a8c1ee60ae",
         "title": "Bank of Japan Monetary Policy Decision",
@@ -1824,9 +1800,9 @@
         "name": "Federal Reserve",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "status": "degraded",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "warning": "No parsable events returned",
-        "eventsParsed": 1,
+        "eventsParsed": 0,
         "fallback": "previous feed"
       },
       {
@@ -1834,7 +1810,7 @@
         "name": "U.S. Bureau of Labor Statistics",
         "url": "https://www.bls.gov/schedule/news_release/bls.ics",
         "status": "degraded",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "warning": "'No time zone found with key US-Eastern'",
         "eventsParsed": 0,
         "fallback": "previous feed"
@@ -1844,7 +1820,7 @@
         "name": "U.S. Bureau of Economic Analysis",
         "url": "https://www.bea.gov/news/schedule",
         "status": "healthy",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "eventsParsed": 24
       },
       {
@@ -1852,7 +1828,7 @@
         "name": "European Central Bank",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "status": "degraded",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "warning": "'No time zone found with key Europe/Frankfurt'",
         "eventsParsed": 0,
         "fallback": "previous feed"
@@ -1862,7 +1838,7 @@
         "name": "Bank of England",
         "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
         "status": "healthy",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "eventsParsed": 16
       },
       {
@@ -1870,7 +1846,7 @@
         "name": "Bank of Japan",
         "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
         "status": "healthy",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "eventsParsed": 26
       },
       {
@@ -1878,7 +1854,7 @@
         "name": "Swiss National Bank",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "status": "healthy",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "eventsParsed": 16
       },
       {
@@ -1886,7 +1862,7 @@
         "name": "U.S. Treasury Auctions",
         "url": "https://www.treasurydirect.gov/xml/PendingAuctions.xml",
         "status": "degraded",
-        "lastChecked": "2027-01-01T06:49:48.474267Z",
+        "lastChecked": "2027-01-02T13:39:25.480116Z",
         "warning": "HTTP Error 404: The requested content does not exist.",
         "eventsParsed": 0,
         "fallback": "previous feed"
